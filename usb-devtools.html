@@ -40,6 +40,8 @@ nav { display: flex; align-items: center; justify-content: space-between; paddin
 .dot { width: 8px; height: 8px; border-radius: 50%; display: inline-block; }
 .dot.w { background: #378ADD; } .dot.m { background: #888; } .dot.l { background: #EF9F27; }
 a.dl { font-size: 11px; color: #185FA5; text-decoration: none; display: inline-flex; align-items: center; gap: 4px; }
+a.dl.wip-dl { color: #bbb; cursor: pointer; }
+.wip { font-size: 11px; color: #999; background: #f5f5f3; padding: 2px 8px; border-radius: 4px; }
 footer { border-top: 1px solid #eee; padding: 18px 24px; font-size: 12px; color: #999; display: flex; justify-content: space-between; flex-wrap: wrap; gap: 8px; align-items: center; }
 .premium-section { padding: 40px 24px; background: #0f0f0f; color: #fff; }
 .premium-section .section-title { color: #888; }
@@ -101,8 +103,8 @@ footer { border-top: 1px solid #eee; padding: 18px 24px; font-size: 12px; color:
       <p>接続中のUSBデバイスをリアルタイムで一覧表示。抜き差しのログも自動記録。</p>
       <div class="dl-list">
         <div class="dl-row"><span class="os"><span class="dot w"></span>Windows</span><a href="https://drive.usercontent.google.com/download?id=1fo139gL3iQcQzf_xYXgSS4TDBKprBarv&export=download&authuser=0" class="dl"><i class="ti ti-download"></i> .exe v1.3.0</a></div>
-        <div class="dl-row"><span class="os"><span class="dot m"></span>macOS</span><a href="#" class="dl"><i class="ti ti-download"></i> .dmg v1.3.0</a></div>
-        <div class="dl-row"><span class="os"><span class="dot l"></span>Linux</span><a href="#" class="dl"><i class="ti ti-download"></i> .deb / .rpm</a></div>
+        <div class="dl-row"><span class="os"><span class="dot m"></span>macOS</span><a href="#" onclick="wip();return false;" class="dl wip-dl"><i class="ti ti-download"></i> ダウンロード</a></div>
+        <div class="dl-row"><span class="os"><span class="dot l"></span>Linux</span><a href="#" onclick="wip();return false;" class="dl wip-dl"><i class="ti ti-download"></i> ダウンロード</a></div>
       </div>
     </div>
     <div class="card">
@@ -110,9 +112,9 @@ footer { border-top: 1px solid #eee; padding: 18px 24px; font-size: 12px; color:
       <h3>USB Guard</h3>
       <p>許可リスト外のUSBデバイスの接続をブロック・通知する管理ツール。</p>
       <div class="dl-list">
-        <div class="dl-row"><span class="os"><span class="dot w"></span>Windows</span><a href="#" class="dl"><i class="ti ti-download"></i> .exe v0.9.1</a></div>
-        <div class="dl-row"><span class="os"><span class="dot m"></span>macOS</span><a href="#" class="dl"><i class="ti ti-download"></i> .dmg v0.9.1</a></div>
-        <div class="dl-row"><span class="os"><span class="dot l"></span>Linux</span><a href="#" class="dl"><i class="ti ti-download"></i> .deb / .rpm</a></div>
+        <div class="dl-row"><span class="os"><span class="dot w"></span>Windows</span><a href="https://drive.usercontent.google.com/download?id=1LjsOpT9n9Q6q5yFkP4COUGFkgSR3ieHp&export=download" class="dl"><i class="ti ti-download"></i> .exe v0.9.1</a></div>
+        <div class="dl-row"><span class="os"><span class="dot m"></span>macOS</span><a href="#" onclick="wip();return false;" class="dl wip-dl"><i class="ti ti-download"></i> ダウンロード</a></div>
+        <div class="dl-row"><span class="os"><span class="dot l"></span>Linux</span><a href="#" onclick="wip();return false;" class="dl wip-dl"><i class="ti ti-download"></i> ダウンロード</a></div>
       </div>
     </div>
     <div class="card">
@@ -120,9 +122,9 @@ footer { border-top: 1px solid #eee; padding: 18px 24px; font-size: 12px; color:
       <h3>USB Monitor</h3>
       <p>転送速度・接続時間などをグラフで可視化。パフォーマンス確認に。</p>
       <div class="dl-list">
-        <div class="dl-row"><span class="os"><span class="dot w"></span>Windows</span><a href="#" class="dl"><i class="ti ti-download"></i> .exe v1.0.2</a></div>
-        <div class="dl-row"><span class="os"><span class="dot m"></span>macOS</span><a href="#" class="dl"><i class="ti ti-download"></i> .dmg v1.0.2</a></div>
-        <div class="dl-row"><span class="os"><span class="dot l"></span>Linux</span><a href="#" class="dl"><i class="ti ti-download"></i> .deb / .rpm</a></div>
+        <div class="dl-row"><span class="os"><span class="dot w"></span>Windows</span><a href="https://drive.usercontent.google.com/download?id=1arlsqLydAq766ptwcJWL0TxP_Pr4cBs9&export=download" class="dl"><i class="ti ti-download"></i> .exe v1.0.2</a></div>
+        <div class="dl-row"><span class="os"><span class="dot m"></span>macOS</span><a href="#" onclick="wip();return false;" class="dl wip-dl"><i class="ti ti-download"></i> ダウンロード</a></div>
+        <div class="dl-row"><span class="os"><span class="dot l"></span>Linux</span><a href="#" onclick="wip();return false;" class="dl wip-dl"><i class="ti ti-download"></i> ダウンロード</a></div>
       </div>
     </div>
   </div>
@@ -156,5 +158,41 @@ footer { border-top: 1px solid #eee; padding: 18px 24px; font-size: 12px; color:
     <span class="badge linux"><i class="ti ti-brand-ubuntu"></i> Linux</span>
   </span>
 </footer>
+<style>
+@keyframes fadeIn { from { opacity:0; } to { opacity:1; } }
+@keyframes fadeOut { from { opacity:1; } to { opacity:0; } }
+@keyframes slideDown { from { opacity:0; transform:translateY(-40px); } to { opacity:1; transform:translateY(0); } }
+@keyframes slideUp { from { opacity:1; transform:translateY(0); } to { opacity:0; transform:translateY(-40px); } }
+.modal-overlay { display:none; position:fixed; top:0; left:0; width:100%; height:100%; background:rgba(0,0,0,0.5); z-index:9999; align-items:center; justify-content:center; }
+.modal-overlay.show { display:flex; animation:fadeIn 0.3s ease; }
+.modal-overlay.hide { display:flex; animation:fadeOut 0.3s ease forwards; }
+.modal-overlay.hide .modal-box { animation:slideUp 0.3s cubic-bezier(0.25,0.8,0.25,1) forwards; }
+@keyframes slideDown { from { opacity:0; transform:translateY(-40px); } to { opacity:1; transform:translateY(0); } }
+.modal-box { background:#fff; border-radius:12px; padding:28px 24px; max-width:320px; width:90%; text-align:center; box-shadow:0 8px 32px rgba(0,0,0,0.18); animation:slideDown 0.35s cubic-bezier(0.25,0.8,0.25,1); }
+.modal-box p { font-size:14px; line-height:1.7; color:#333; margin-bottom:20px; }
+.modal-ok { background:#1a1a1a; color:#fff; border:none; border-radius:8px; padding:10px 32px; font-size:14px; font-weight:500; cursor:pointer; }
+</style>
+
+<div class="modal-overlay" id="wipModal">
+  <div class="modal-box">
+    <p>申し訳ございません。<br>現在開発段階でございます。<br>OKを押してこのウィンドウを閉じます。</p>
+    <button class="modal-ok" onclick="closeModal()">OK</button>
+  </div>
+</div>
+
+<script>
+function wip() {
+  const modal = document.getElementById('wipModal');
+  modal.classList.remove('hide');
+  modal.classList.add('show');
+}
+function closeModal() {
+  const modal = document.getElementById('wipModal');
+  modal.classList.add('hide');
+  setTimeout(() => {
+    modal.classList.remove('show', 'hide');
+  }, 300);
+}
+</script>
 </body>
 </html>
